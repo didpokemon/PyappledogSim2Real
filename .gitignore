@@ -1,0 +1,14 @@
+# 本地 AI 助手配置与草稿
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
+outline.md
+
+# 原始大体积视频（README 已使用 assets/demos/*.gif）
+videos/
+
+# 常见临时文件
+__pycache__/
+*.pyc
+.DS_Store
